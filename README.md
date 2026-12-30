@@ -28,11 +28,7 @@ LEDs blink one by one up to the current level. They join at 1%, 25%, 50%, 70% an
 The buzzer runs in a separate FreeRTOS task. It starts beeping at 90% and stops when the level drops below 85%. The level is also printed to the Serial Monitor at 115200 baud.
 
 ## Run in Wokwi
-
-1. Create a new ESP32 project on [wokwi.com](https://wokwi.com).
-2. Replace `sketch.ino` and `diagram.json` with the files from this repository.
-3. Start the simulation.
-4. Click the ultrasonic sensor and change the distance to change the water level.
+https://wokwi.com/projects/484819026761653249
 
 ## Real hardware note
 
